@@ -22,3 +22,8 @@ What affects students' final maths grades?
 3. Students studying over 5 hours a week averaged about 11.3, compared with about 10.1 for those studying less.
 4. Earlier grades were closely linked to the final grade (G2 correlation 0.90).
 5. 38 students (about 10%) scored 0. Excluding them raises the mean grade from 10.4 to 11.5.
+
+## Conclusion
+Past failures and earlier grades (G1, G2) are the strongest predictors of the final grade. Study time has a smaller effect.
+
+Author: Suhas A M
